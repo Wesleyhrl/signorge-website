@@ -43,7 +43,7 @@ export default function PoliticaDePrivacidade() {
                 Política de Privacidade
               </h1>
               <p className="text-sm font-medium">
-                atualizada em <time dateTime="2026-11-25">25/11/2026</time>
+                atualizada em <time dateTime="2026-11-30">30/11/2026</time>
               </p>
               <p>
                 Esta política explica como os dados pessoais são tratados na
@@ -88,8 +88,16 @@ export default function PoliticaDePrivacidade() {
                   solicitação.
                 </p>
                 <p>
-                  Os dados técnicos que a hospedagem pode registrar durante a
-                  navegação ainda estão em verificação.
+                  Durante a navegação, os serviços que disponibilizam e
+                  protegem o site podem tratar dados técnicos relacionados ao
+                  acesso, como endereço IP, data e horário da requisição, página
+                  acessada e informações sobre o navegador ou dispositivo.
+                  Dependendo do contexto, esses dados podem estar relacionados a
+                  uma pessoa identificada ou identificável.
+                </p>
+                <p>
+                  O site também utiliza o Cloudflare Web Analytics para obter
+                  métricas de acesso e desempenho das páginas.
                 </p>
               </section>
 
@@ -117,6 +125,14 @@ export default function PoliticaDePrivacidade() {
                   exigido por uma obrigação legal ou regulatória, aplica-se o
                   art. 7º, II, da LGPD.
                 </p>
+                <p>
+                  Os dados técnicos podem ser utilizados para disponibilizar e
+                  proteger o site, identificar falhas e compreender seu
+                  desempenho. Quando essas atividades envolverem dados pessoais,
+                  a Signorge poderá tratá-los com base no legítimo interesse
+                  (art. 7º, IX, da LGPD), observadas a necessidade do tratamento,
+                  as expectativas dos visitantes e a proteção de seus direitos.
+                </p>
               </section>
 
               <section className="space-y-3">
@@ -124,10 +140,16 @@ export default function PoliticaDePrivacidade() {
                   Cookies e tecnologias de rastreamento
                 </h2>
                 <p>
-                  A aplicação do site não usa cookies, armazenamento persistente
-                  no navegador nem ferramentas de rastreamento. O uso dessas
-                  tecnologias pela hospedagem em produção ainda está em
-                  verificação.
+                  O Cloudflare Web Analytics utiliza um recurso executado no
+                  navegador para produzir métricas de acesso e desempenho.
+                  Segundo a Cloudflare, o Web Analytics não utiliza cookies nem
+                  armazenamento local no navegador para produzir essas métricas.
+                </p>
+                <p>
+                  Separadamente, os recursos de segurança da Cloudflare podem
+                  utilizar cookies ou tecnologias semelhantes para ajudar a
+                  proteger o site, conforme os recursos ativados e as condições
+                  de acesso.
                 </p>
               </section>
 
@@ -136,11 +158,32 @@ export default function PoliticaDePrivacidade() {
                   Compartilhamento e serviços de terceiros
                 </h2>
                 <p>
-                  WhatsApp Business e Gmail serão usados para trocar mensagens
+                  A Oracle Cloud Infrastructure é utilizada para hospedar o
+                  site. A Cloudflare fornece serviços de rede, distribuição de
+                  conteúdo, segurança e medição de desempenho. Esses fornecedores
+                  podem tratar dados técnicos necessários à prestação de seus
+                  serviços.
+                </p>
+                <p>
+                  WhatsApp Business e Gmail são usados para trocar mensagens
                   de atendimento. O site também contém links para LinkedIn,
                   GitHub e uma demonstração externa de projeto. Ao acessar esses
                   serviços, você pode consultar seus avisos de privacidade para
                   saber como cada plataforma trata dados pessoais.
+                </p>
+              </section>
+
+              <section className="space-y-3">
+                <h2 className={sectionTitleClassName}>
+                  Transferências internacionais de dados
+                </h2>
+                <p>
+                  O site é hospedado na região de São Paulo da Oracle Cloud
+                  Infrastructure, onde também são mantidos seus backups
+                  automáticos. Alguns fornecedores utilizados pela Signorge podem
+                  processar dados ou acessá-los fora do Brasil para prestar seus
+                  serviços. A Cloudflare opera uma rede internacional e pode
+                  tratar dados técnicos em diferentes países.
                 </p>
                 <p>
                   WhatsApp Business e Gmail podem processar ou armazenar dados
@@ -176,6 +219,14 @@ export default function PoliticaDePrivacidade() {
                   </a>
                   .
                 </p>
+                <p>
+                  Quando uma operação configurar transferência internacional
+                  de dados pessoais, sua realização observará a LGPD e as regras
+                  da ANPD. Os mecanismos aplicáveis dependem do serviço, dos
+                  termos contratados e da operação realizada. Você pode
+                  solicitar mais informações pelo canal de privacidade informado
+                  nesta política.
+                </p>
               </section>
 
               <section className="space-y-3">
@@ -196,6 +247,16 @@ export default function PoliticaDePrivacidade() {
                   houver mais necessidade nem fundamento legal para
                   conservá-los, serão excluídos dos registros mantidos pela
                   Signorge.
+                </p>
+                <p>
+                  Registros técnicos e backups podem ser conservados conforme a
+                  necessidade de funcionamento, segurança e recuperação dos
+                  serviços, observadas as obrigações legais aplicáveis.
+                </p>
+                <p>
+                  A Signorge adota medidas técnicas de proteção, incluindo
+                  comunicação por HTTPS, controle de acesso à infraestrutura e
+                  mecanismos de proteção contra acessos indevidos.
                 </p>
               </section>
 
