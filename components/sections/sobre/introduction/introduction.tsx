@@ -38,17 +38,17 @@ export default function Introduction() {
               </div>
             </div>
           </Reveal>
-          <Reveal direction="left" delay={0.15}>
-            <figure className="w-full max-w-84.5 justify-self-center lg:justify-self-end">
-              <Image
-                src={portrait}
-                alt="Retrato ilustrado de Wesley Henrique à mesa de trabalho com um notebook."
-                sizes="(max-width: 369px) calc(100vw - 40px), 330px"
-                loading="eager"
-                className="h-auto w-full rounded-2xl shadow-[10px_14px_3px_#6670854c]"
-              />
-            </figure>
-          </Reveal>
+
+          <figure className="w-full max-w-84.5 justify-self-center lg:justify-self-end">
+            <Image
+              src={portrait}
+              alt="Retrato ilustrado de Wesley Henrique à mesa de trabalho com um notebook."
+              sizes="(max-width: 370px) calc(100vw - 32px), 338px"
+              loading="eager"
+              fetchPriority="high"
+              className="h-auto w-full rounded-2xl shadow-[10px_14px_3px_#6670854c]"
+            />
+          </figure>
         </div>
       </Container>
     </section>

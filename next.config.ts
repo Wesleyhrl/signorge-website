@@ -6,7 +6,7 @@ const isDevelopment = process.env.NODE_ENV === "development";
 // Swiper and image placeholders. Development also needs debugging and HMR.
 const contentSecurityPolicy = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : " https://static.cloudflareinsights.com"}`,
   "script-src-attr 'none'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",

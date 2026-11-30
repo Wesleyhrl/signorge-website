@@ -15,7 +15,7 @@ export default function PortfolioProjectCard({
 
   return (
     <article
-      aria-labelledby={`${id}-heading`}
+      aria-labelledby={`project-${id}-heading`}
       className="flex min-w-0 flex-col rounded-2xl border border-border bg-background shadow-sm"
     >
       {image && (
@@ -32,7 +32,7 @@ export default function PortfolioProjectCard({
       )}
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <h3
-          id={`${id}-heading`}
+          id={`project-${id}-heading`}
           className="font-display text-xl leading-tight font-semibold tracking-tight wrap-anywhere sm:text-2xl"
         >
           {title}
