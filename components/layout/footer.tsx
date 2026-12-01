@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/container";
 import { Mail, MapPin } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { whatsappUrl } from "@/data/contact";
+import { linkedinUrl, whatsappUrl } from "@/data/contact";
 
 export default function Footer() {
   return (
@@ -33,10 +33,10 @@ export default function Footer() {
 
             <div className="flex flex-col items-start gap-1 md:items-end md:pt-1">
               <div className="flex gap-2">
-                <a href="#" aria-label="LinkedIn da Signorge">
+                <a href={linkedinUrl} target="_blank" aria-label="LinkedIn da Signorge">
                   <LinkedInIcon className="size-5.5 hover:text-signal/60" />
                 </a>
-                <a href={whatsappUrl} aria-label="WhatsApp da Signorge">
+                <a href={whatsappUrl} target="_blank" aria-label="WhatsApp da Signorge">
                   <WhatsAppIcon className="size-5.5 text-signal hover:text-signal/60" />
                 </a>
               </div>

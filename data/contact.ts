@@ -5,3 +5,5 @@ const message = encodeURIComponent(
 );
 
 export const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+
+export const linkedinUrl = "https://www.linkedin.com/company/signorge";
