@@ -3,18 +3,22 @@ import type { StaticImageData } from "next/image";
 import type { ComponentType, SVGProps } from "react";
 import { AwsIcon } from "@/components/icons/aws-icon";
 import { BootstrapIcon } from "@/components/icons/bootstrap-icon";
+import { CloudflareIcon } from "@/components/icons/cloudflare-icon";
 import { CssIcon } from "@/components/icons/css-icon";
 import { CypressIcon } from "@/components/icons/cypress-icon";
 import { FastApiIcon } from "@/components/icons/fastapi-icon";
 import { FigmaIcon } from "@/components/icons/figma-icon";
 import { GitIcon } from "@/components/icons/git-icon";
+import { GitHubActionsIcon } from "@/components/icons/github-actions-icon";
 import { GitHubIcon } from "@/components/icons/github-icon";
 import { HtmlIcon } from "@/components/icons/html-icon";
 import { JavaScriptIcon } from "@/components/icons/javascript-icon";
 import { JestIcon } from "@/components/icons/jest-icon";
+import { LinuxIcon } from "@/components/icons/linux-icon";
 import { MongoDbIcon } from "@/components/icons/mongodb-icon";
 import { MysqlIcon } from "@/components/icons/mysql-icon";
 import { NextJsIcon } from "@/components/icons/nextjs-icon";
+import { NginxIcon } from "@/components/icons/nginx-icon";
 import { NodeJsIcon } from "@/components/icons/nodejs-icon";
 import { PostgreSqlIcon } from "@/components/icons/postgresql-icon";
 import { PythonIcon } from "@/components/icons/python-icon";
@@ -72,6 +76,19 @@ export const technologyGroups: TechnologyGroup[] = [
     ],
   },
   {
+    id: "cloud-devops",
+    title: "Cloud & DevOps",
+    technologies: [
+      { name: "Linux", icon: LinuxIcon },
+      { name: "Docker", icon: DockerIcon },
+      { name: "Nginx", icon: NginxIcon },
+      { name: "Cloudflare", icon: CloudflareIcon },
+      { name: "AWS", icon: AwsIcon },
+      { name: "GitHub Actions", icon: GitHubActionsIcon },
+      { name: "CI/CD", icon: GitBranch },
+    ],
+  },
+  {
     id: "tools",
     title: "Ferramentas e outros conhecimentos",
     technologies: [
@@ -80,9 +97,6 @@ export const technologyGroups: TechnologyGroup[] = [
       { name: "Jest", icon: JestIcon },
       { name: "Cypress", icon: CypressIcon },
       { name: "Figma", icon: FigmaIcon },
-      { name: "Docker", icon: DockerIcon },
-      { name: "AWS", icon: AwsIcon },
-      { name: "CI/CD", icon: GitBranch },
     ],
   },
 ];
@@ -103,14 +117,18 @@ export const portfolioProjects: PortfolioProject[] = [
     id: "signorge",
     title: "Signorge",
     description:
-      "Site institucional do em estúdio de desenvolvimento web, com planejamento, design e desenvolvimento próprios. Apresenta serviços, portfólio e trajetória profissional em uma interface responsiva, com animações e carrossel de projetos com visualização ampliada.",
+      "Site institucional da Signorge, estúdio independente de desenvolvimento web, com foco em desempenho, acessibilidade e SEO. Conta com infraestrutura containerizada em uma VPS Linux, proxy reverso, CDN e pipeline de CI/CD para deploy automatizado. A página inicial alcançou 100/100 em desempenho, acessibilidade e SEO na avaliação móvel do PageSpeed Insights.",
     technologies: [
       "Next.js",
       "React",
       "TypeScript",
-      "Tailwind",
-      "Motion",
+      "Tailwind CSS",
       "Docker",
+      "GitHub Actions",
+      "Oracle Cloud (OCI)",
+      "Ubuntu (Linux)",
+      "Nginx",
+      "Cloudflare",
     ],
     image: {
       src: signorgeImage,
