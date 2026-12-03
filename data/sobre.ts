@@ -16,7 +16,6 @@ import { JavaScriptIcon } from "@/components/icons/javascript-icon";
 import { JestIcon } from "@/components/icons/jest-icon";
 import { LinuxIcon } from "@/components/icons/linux-icon";
 import { MongoDbIcon } from "@/components/icons/mongodb-icon";
-import { MysqlIcon } from "@/components/icons/mysql-icon";
 import { NextJsIcon } from "@/components/icons/nextjs-icon";
 import { NginxIcon } from "@/components/icons/nginx-icon";
 import { NodeJsIcon } from "@/components/icons/nodejs-icon";
@@ -72,7 +71,6 @@ export const technologyGroups: TechnologyGroup[] = [
     technologies: [
       { name: "PostgreSQL", icon: PostgreSqlIcon },
       { name: "MongoDB", icon: MongoDbIcon },
-      { name: "MySQL", icon: MysqlIcon },
     ],
   },
   {
